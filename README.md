@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🥠 Dev Fortune Cookie
 
-## Getting Started
+**Daily wisdom, uncomfortable truths, and humor for developers.**
 
-First, run the development server:
+A beautiful, interactive fortune cookie experience for programmers. Click the cookie to crack it open and reveal your destiny.
+
+## ✨ Features
+
+- **Interactive Cookie**: Click to crack open with satisfying animations
+- **5 Fortune Categories**:
+  - 🧘 **Ancient Wisdom** - Timeless programming principles
+  - 💀 **Uncomfortable Truths** - Things we all know but won't admit
+  - 😂 **Debugging Humor** - Developer jokes and puns
+  - ⚠️ **Fair Warnings** - Lessons learned the hard way
+  - 🔮 **Prophecies** - What the code has in store for you
+- **Daily Fortune**: Same fortune for everyone each day
+- **Random Mode**: Keep clicking for more fortunes
+- **Share Button**: Copy formatted fortune for social media
+- **Beautiful UI**: Animated particles, gradients, and glows
+
+## 🎯 Sample Fortunes
+
+> "That 'temporary fix' you wrote three years ago? It's now critical infrastructure."
+> — Uncomfortable Truth
+
+> "99 little bugs in the code, 99 little bugs. Take one down, patch it around... 127 little bugs in the code."
+> — Debugging Humor
+
+> "Never deploy on a Friday. The weekend knows when you're vulnerable."
+> — Fair Warning
+
+## 🛠️ Tech Stack
+
+- **Next.js 16** with App Router
+- **TypeScript** for type safety
+- **Tailwind CSS** for styling
+- **60+ handcrafted fortunes**
+
+## 🚀 Getting Started
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📦 Project Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+src/
+├── app/
+│   ├── page.tsx      # Main fortune cookie UI
+│   ├── layout.tsx    # App layout with metadata
+│   └── globals.css   # Global styles
+└── data/
+    └── fortunes.ts   # All fortunes and helper functions
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🤝 Contributing
 
-## Learn More
+Got a great developer fortune? Open a PR! Guidelines:
+- Keep it under 140 characters for shareability
+- Must be relatable to software developers
+- No offensive content
+- Attribute quotes when applicable
 
-To learn more about Next.js, take a look at the following resources:
+## 📜 License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+MIT © [Henry the Great](https://henry-the-great.com)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*May your code compile on the first try.* 🗿
